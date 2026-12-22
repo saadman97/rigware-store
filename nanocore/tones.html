@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tones · Nanocore | RIGWARE</title>
+<meta name="description" content="Community amp and pedal captures from the RESONA Tone Library, and how to load them into Nanocore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Sometype+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="logo" href="../index.html"><img src="../img/logo.svg" width="1260" height="360" alt="RIGWARE home"></a>
+  <nav aria-label="Main">
+    <a href="index.html">Nanocore</a>
+    <a href="tones.html" aria-current="page">Tones</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a class="cart" href="../cart.html">Cart<span data-cart-count></span></a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="intro wrap">
+  <div>
+    <h1 class="title">Tones</h1>
+    <p class="lead">Real amps and pedals, captured by players with RESONA. Load one into any of Nanocore’s 30 AMP slots.</p>
+  </div>
+  <img class="bob" src="img/fx-amp.webp" width="416" height="332" alt="">
+</section>
+
+<section class="panel">
+  <div class="wrap">
+    <h2>Pick a tone</h2>
+    <div class="filters">
+      <div class="seg" id="types" role="group" aria-label="Type">
+        <button type="button" aria-pressed="true">All</button>
+        <button type="button" aria-pressed="false">Amp</button>
+        <button type="button" aria-pressed="false">Amp + Cab</button>
+        <button type="button" aria-pressed="false">Pedal</button>
+      </div>
+      <div class="seg" id="plays" role="group" aria-label="Instrument">
+        <button type="button" aria-pressed="true">All</button>
+        <button type="button" aria-pressed="false">Guitar</button>
+        <button type="button" aria-pressed="false">Bass</button>
+      </div>
+      <label class="find"><span>Search</span><input type="search" id="find" autocomplete="off"></label>
+    </div>
+    <p class="count" id="count" aria-live="polite">21 tones</p>
+    <ul class="cards" id="tones">
+      <li data-type="Amp + Cab" data-for="Guitar"><img src="img/fx-cab.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Acoustic Sim</h3><p class="meta">Amp + Cab · Guitar · by LIVTRA Creator</p><p>Acoustic guitar sound from an electric.</p></div></li>
+      <li data-type="Amp + Cab" data-for="Guitar"><img src="img/fx-cab.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Marshall JCM800</h3><p class="meta">Amp + Cab · Guitar · by LIVTRA Creator</p><p>The JCM800 with its cabinet, ready to play.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Marshall Studio JCM800</h3><p class="meta">Amp · Guitar · by souce1980</p><p>Studio JCM800, captured on the high side.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Diezel VH4</h3><p class="meta">Amp · Guitar · by detsune</p><p>Channel 4 of the 100W four-channel valve head. Tight, high gain.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>ENGL Powerball</h3><p class="meta">Amp · Guitar · by dragonan</p><p>Captured with RESONA.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Flint</h3><p class="meta">Amp · Guitar</p><p>Modern high gain with tight lows and pushed mids, for heavy riffs.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Brit8000</h3><p class="meta">Amp · Guitar</p><p>Gritty British crunch with forward mids. Good for palm mutes.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>BritishTubeLead2</h3><p class="meta">Amp · Guitar</p><p>British tube lead voice for solos, with strong mids.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>AmericanTubeClean</h3><p class="meta">Amp · Guitar</p><p>Open American clean with round lows and a bright attack.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>American Crunch</h3><p class="meta">Amp · Guitar · by yogi</p><p>Cleans up from your volume knob and picking.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Chime</h3><p class="meta">Amp · Guitar</p><p>Sparkling American clean for arpeggios and country picking.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Daybreak</h3><p class="meta">Amp · Guitar</p><p>Bright, open clean with clear notes.</p></div></li>
+      <li data-type="Amp" data-for="Guitar"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Stillwater</h3><p class="meta">Amp · Guitar</p><p>Smooth, warm clean, from glassy to softly compressed.</p></div></li>
+      <li data-type="Amp" data-for="Bass"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>MARKVINpreF2</h3><p class="meta">Amp · Bass · by MARSALL</p><p>Bass preamp, captured with RESONA.</p></div></li>
+      <li data-type="Amp" data-for="Bass"><img src="img/fx-amp.webp" width="416" height="332" loading="lazy" alt=""><div><h3>PEAVEY miniMAX 600</h3><p class="meta">Amp · Bass · by Seba5150</p><p>Bass head. An early version its maker plans to update.</p></div></li>
+      <li data-type="Pedal" data-for="Guitar"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>TS9</h3><p class="meta">Pedal · Guitar · by Livtra Admin</p><p>Focused mids. Low drive for attack, high drive for smooth leads.</p></div></li>
+      <li data-type="Pedal" data-for="Guitar"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>OCD</h3><p class="meta">Pedal · Guitar · by Livtra Admin</p><p>Amp-like edge on open chords, thicker as you add drive.</p></div></li>
+      <li data-type="Pedal" data-for="Guitar"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Boss SD-1</h3><p class="meta">Pedal · Guitar · by Ebele</p><p>Tone knob set at one o’clock.</p></div></li>
+      <li data-type="Pedal" data-for="Guitar"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Treble Overdrive</h3><p class="meta">Pedal · Guitar · by K1</p><p>Overdrive with its own treble control.</p></div></li>
+      <li data-type="Pedal" data-for="Guitar"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>Three-Knob Boost</h3><p class="meta">Pedal · Guitar · by K1</p><p>Boost with drive, tone and level.</p></div></li>
+      <li data-type="Pedal" data-for="Bass"><img src="img/fx-fx2.webp" width="416" height="332" loading="lazy" alt=""><div><h3>RNDI-M</h3><p class="meta">Pedal · Bass · by Tutuco</p><p>Rupert Neve Designs DI for bass, captured with RESONA.</p></div></li>
+    </ul>
+    <p class="note">A selection from the RESONA Tone Library, December 2026. Names of amps and pedals belong to their makers.</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Load it into Nanocore</h2>
+  <ol class="steps light">
+    <li>Connect Nanocore to your computer over USB-C and open ToneCommand.</li>
+    <li>Open the Tone Library inside ToneCommand and choose a tone.</li>
+    <li>Import it, then save it to an AMP slot.</li>
+    <li>Add that slot to your signal chain and play.</li>
+  </ol>
+  <p class="after"><a class="btn" href="downloads.html">See what to install</a></p>
+</section>
+</main>
+
+<footer class="wrap">
+  <a class="logo" href="../index.html"><img src="../img/logo.svg" width="1260" height="360" loading="lazy" alt="RIGWARE home"></a>
+  <nav aria-label="Footer">
+    <a href="tones.html">Tones</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../track.html">Track order</a>
+    <a href="https://wa.me/rigware" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.facebook.com/rigwarebd/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/rigwarebd/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</footer>
+<script src="../js/config.js"></script>
+<script src="../js/store.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

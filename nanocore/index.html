@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nanocore | RIGWARE</title>
+<meta name="description" content="Nanocore is a 126g multi-effect processor with an 8 FX chain, USB-C recording and NAM profile support. Buy it from RIGWARE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Sometype+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="logo" href="../index.html"><img src="../img/logo.svg" width="1260" height="360" alt="RIGWARE home"></a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Nanocore</a>
+    <a href="tones.html">Tones</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a class="cart" href="../cart.html">Cart<span data-cart-count></span></a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero wrap">
+  <div>
+    <h1><span>NANO</span><span>CORE</span></h1>
+    <p class="lead">An 8 FX chain in a 126g box. Every block has its own little character on the screen. For practice, recording and live use.</p>
+    <div class="buy" id="buy">
+      <span class="price" data-price></span>
+      <button type="button" class="btn" data-add="nanocore">Add to cart</button>
+      <a class="btn" data-ask hidden href="https://wa.me/rigware" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+    <a class="inside" href="#breakdown">See what's inside</a>
+  </div>
+  <div class="hero-pic">
+    <img class="bob" src="img/front.webp" width="926" height="567" alt="Front of the Nanocore: a pixel-art effects screen on the left, Master and Selector knobs on the right">
+  </div>
+</section>
+
+<section id="breakdown" class="panel">
+  <div class="wrap">
+    <h2 class="mid">Product breakdown</h2>
+    <div class="parts">
+      <ul id="parts-left"></ul>
+      <div class="device callouts">
+        <img src="img/angle-left.webp" width="903" height="757" alt="Nanocore seen from the front left, with its ports along the top edge">
+        <div id="pins"></div>
+      </div>
+      <ul id="parts-right"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="effects">
+  <h2>Inside the 8 FX chain</h2>
+  <p class="lead">Your signal runs through all eight blocks. Use them in this order, or move them around.</p>
+  <div class="split">
+    <div class="sprites" id="sprites"></div>
+    <div class="readout" aria-live="polite">
+      <p class="tag" id="fx-code"></p>
+      <h3 id="fx-name"></h3>
+      <p id="fx-text"></p>
+      <ul class="chips" id="fx-types"></ul>
+      <p class="more"><a href="updates.html">More effects in firmware 1.2</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="io">
+  <div class="wrap split center">
+    <img src="img/rear.webp" width="947" height="535" loading="lazy" alt="Rear of the Nanocore with power button, USB-C, input, output and headphone ports">
+    <div>
+      <h2>How it connects</h2>
+      <dl class="io">
+        <div><dt>USB audio</dt><dd>Direct recording to a phone or computer, no driver needed</dd></div>
+        <div><dt>Loopback</dt><dd>Loopback recording with a separated backing track</dd></div>
+        <div><dt>BT / USB input</dt><dd>Backing tracks with their own volume</dd></div>
+        <div><dt>MIDI</dt><dd>Wireless over BT, or wired</dd></div>
+        <div><dt>Input gain</dt><dd>Set independently for your instrument</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="themes">
+  <h2>Change its whole personality</h2>
+  <div class="split center">
+    <div class="device">
+      <img src="img/front.webp" width="926" height="567" loading="lazy" alt="Nanocore showing the selected screen theme">
+      <img id="screen" src="img/screen-neon.webp" width="714" height="531" alt="">
+    </div>
+    <div>
+      <div class="picks" id="picks" role="group" aria-label="Screen theme"></div>
+      <p>Official theme packs keep coming. To make your own, open the Theme page in the LIVTRA software for macOS or Windows.</p>
+      <ul class="ticks">
+        <li>Edit the 320×240 device canvas and replace its artwork</li>
+        <li>Import fonts and multilingual text</li>
+        <li>Save as .theme, or upload .uia1 to the Nanocore</li>
+      </ul>
+      <p class="note">Theme editing is not available on iOS or Android.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pink" id="tones">
+  <div class="wrap">
+    <h2>Load up on tones</h2>
+    <div class="tones">
+      <div><h3>30 amps</h3><div class="bits" data-bits></div><p>25 guitar and 5 bass amp models. Every slot can load a RESONA tone capture.</p></div>
+      <div><h3>30 cabs</h3><div class="bits" data-bits></div><p>25 guitar and 5 bass cabinet models. Import third-party IRs to match cabinets and microphones.</p></div>
+      <div><h3>RESONA</h3><p>An open tone ecosystem. Replace RESONA and IR files, audition them, and save them into slots.</p><a href="tones.html">Browse community tones</a></div>
+    </div>
+    <ol class="steps">
+      <li>Connect USB-C to a computer or phone.</li>
+      <li>Open the desktop software or file-management entry.</li>
+      <li>Import RESONA captures or third-party IR files.</li>
+      <li>Save to a slot and add it to your signal chain.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap" id="gallery">
+  <h2>Every angle</h2>
+  <div class="model" id="model" tabindex="0" role="application" aria-label="3D Nanocore. Drag, or use the arrow keys, to rotate it." hidden>
+    <div class="view"></div>
+    <div class="hint" aria-hidden="true">
+      <svg viewBox="0 0 320 52">
+        <path class="track" d="M22 14C60 52 260 52 298 14"/>
+        <path class="tip" d="M8 4h20v6H14v14H8zM312 4h-20v6h14v14h6z"/>
+        <rect class="runner" x="-8" y="-8" width="16" height="16"/>
+      </svg>
+      <p><span class="mouse">Drag to rotate</span><span class="touch">Swipe to rotate</span></p>
+    </div>
+  </div>
+  <div class="slides" id="slides" tabindex="0" role="group" aria-label="Product photos">
+    <img src="img/angle-right.webp" width="992" height="822" loading="lazy" alt="Nanocore from the front right">
+    <img src="img/angle-left.webp" width="903" height="757" loading="lazy" alt="Nanocore from the front left">
+    <img src="img/front.webp" width="926" height="567" loading="lazy" alt="Nanocore from the front">
+    <img src="img/rear.webp" width="947" height="535" loading="lazy" alt="Nanocore from the rear, showing the ports and base">
+  </div>
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+<section class="panel" id="specs">
+  <div class="wrap">
+    <h2>Specifications</h2>
+    <dl class="specs">
+      <div><dt>Size</dt><dd>90.5 × 55.5 × 36.7 mm</dd></div>
+      <div><dt>Weight</dt><dd>approx. 126g</dd></div>
+      <div><dt>Audio</dt><dd>44.1kHz / 24-bit / 103dB dynamic range. 48kHz with firmware 1.2</dd></div>
+      <div><dt>Battery</dt><dd>1300mAh / 3.7V lithium, approx. <span class="nb">9-10 hours</span></dd></div>
+      <div><dt>Input</dt><dd>6.35mm unbalanced TS mono, 1MΩ impedance</dd></div>
+      <div><dt>Output</dt><dd>6.35mm unbalanced TS mono, 100Ω impedance</dd></div>
+      <div><dt>Headphones</dt><dd>3.5mm TRS stereo, drives 16Ω low-impedance headphones</dd></div>
+      <div><dt>USB-C</dt><dd>DC 5V 1A charging, data, driverless recording to PC and phone</dd></div>
+      <div><dt>Control and routing</dt><dd>BT input, USB input, BT wireless MIDI, wired MIDI, Loopback recording, independent input gain</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="end wrap">
+  <p>126g. 9-10 hours.<br>Goes in a pocket.</p>
+  <div class="buy">
+      <span class="price" data-price></span>
+      <button type="button" class="btn" data-add="nanocore">Add to cart</button>
+      <a class="btn" data-ask hidden href="https://wa.me/rigware" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <a class="logo" href="../index.html"><img src="../img/logo.svg" width="1260" height="360" loading="lazy" alt="RIGWARE home"></a>
+  <nav aria-label="Footer">
+    <a href="tones.html">Tones</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../track.html">Track order</a>
+    <a href="https://wa.me/rigware" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.facebook.com/rigwarebd/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/rigwarebd/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</footer>
+<script src="../js/config.js"></script>
+<script src="../js/store.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

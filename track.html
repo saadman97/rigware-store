@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track your order | RIGWARE</title>
+<meta name="description" content="Check a RIGWARE order with its order number.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Saira+Extra+Condensed:wght@900&display=swap">
+<link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a href="index.html"><img src="img/logo.svg" width="1260" height="360" alt="RIGWARE home"></a>
+    <nav aria-label="Main">
+      <a href="nanocore/index.html">Nanocore</a>
+      <a href="track.html" aria-current="page">Track order</a>
+      <a href="cart.html">Cart<span data-cart-count></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page">
+  <div class="placed" id="placed" tabindex="-1" hidden>
+    <h1>Order placed. Thank you!</h1>
+    <p class="lead">This is your order number. Save it, because you need it to track your order.</p>
+    <div class="number"><b id="placed-number"></b><button type="button" class="btn black" id="copy">Copy number</button></div>
+  </div>
+  <div id="intro">
+    <h1>Track your order</h1>
+    <p class="lead">Enter the order number you got when you ordered.</p>
+  </div>
+  <form class="find" id="find">
+    <div class="field">
+      <label for="number">Order number</label>
+      <input id="number" placeholder="RW-" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40">
+    </div>
+    <button class="btn black" id="go">Track order</button>
+  </form>
+  <p class="wrong after" id="wrong" role="alert"></p>
+  <div class="track" id="result" hidden>
+    <section>
+      <h2 id="result-title"></h2>
+      <ol class="stops" id="stops"></ol>
+      <p class="message" id="message" hidden></p>
+    </section>
+    <section class="sum">
+      <h2>Your order</h2>
+      <dl class="totals" id="totals"></dl>
+      <div class="contact"><a class="btn black full" href="https://wa.me/rigware" target="_blank" rel="noopener">Ask about this order</a></div>
+    </section>
+  </div>
+  <section class="mine" id="mine" hidden>
+    <h2>Ordered on this device</h2>
+    <ul id="mine-list"></ul>
+  </section>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/logo.svg" width="1260" height="360" alt="RIGWARE">
+      <p class="tag">Gear for the whole rig</p>
+    </div>
+    <ul>
+      <li><a href="https://wa.me/rigware" target="_blank" rel="noopener"><b>WhatsApp</b>@rigware</a></li>
+      <li><a href="https://www.facebook.com/rigwarebd/" target="_blank" rel="noopener"><b>Facebook</b>rigwarebd</a></li>
+      <li><a href="https://www.instagram.com/rigwarebd/" target="_blank" rel="noopener"><b>Instagram</b>@rigwarebd</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/track.js"></script>
+</body>
+</html>

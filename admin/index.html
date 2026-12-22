@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | RIGWARE</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Saira+Extra+Condensed:wght@900&display=swap">
+<link rel="stylesheet" href="../css/store.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a href="../index.html"><img src="../img/logo.svg" width="1260" height="360" alt="RIGWARE home"></a>
+    <nav aria-label="Admin" id="nav" hidden>
+      <a href="#orders">Orders</a>
+      <a href="#shop">Price and stock</a>
+      <a id="sheet" target="_blank" rel="noopener">Google Sheet</a>
+      <button type="button" id="out">Sign out</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap page" id="main">
+  <form id="login" class="login" hidden>
+    <h1>Admin</h1>
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+    </div>
+    <button class="btn black" id="in">Sign in</button>
+    <p class="wrong after" id="login-wrong" role="alert"></p>
+  </form>
+
+  <p id="loading" class="lead" role="status" hidden>Loading orders…</p>
+
+  <section id="orders-view" hidden>
+    <div class="head"><h1>Orders</h1><button type="button" class="btn black" id="refresh">Refresh</button></div>
+    <p class="alert" id="setup" hidden>The shop isn’t taking orders yet. <a href="#shop">Set the price and delivery charges</a> to open it.</p>
+    <p class="alert" id="orders-wrong" role="alert"></p>
+    <div class="tools">
+      <div class="tabs" id="tabs" role="group" aria-label="Show orders"></div>
+      <div class="field"><label for="search">Search</label><input id="search" type="search" placeholder="Number, name or phone" autocomplete="off"></div>
+    </div>
+    <p id="none" class="lead" hidden></p>
+    <ul id="list" class="orders"></ul>
+  </section>
+
+  <form id="shop-view" class="shop" novalidate hidden>
+    <h1>Price and stock</h1>
+    <p class="lead">Changes show in the shop right away. Orders already placed keep their price.</p>
+    <div class="field"><label for="price">Nanocore price, in taka</label><input id="price" inputmode="numeric" autocomplete="off"></div>
+    <div class="field"><label for="deliveryDhaka">Delivery inside Dhaka, in taka</label><input id="deliveryDhaka" inputmode="numeric" autocomplete="off"></div>
+    <div class="field"><label for="deliveryOutside">Delivery outside Dhaka, in taka</label><input id="deliveryOutside" inputmode="numeric" autocomplete="off"></div>
+    <label class="tick"><input type="checkbox" id="inStock"> Nanocore is in stock</label>
+    <button class="btn black" id="save">Save changes</button>
+    <p class="after" id="shop-note" role="status"></p>
+  </form>
+</main>
+<script src="../js/config.js"></script>
+<script src="../js/store.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

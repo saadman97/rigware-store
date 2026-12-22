@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart | RIGWARE</title>
+<meta name="description" content="Your RIGWARE cart and checkout.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Saira+Extra+Condensed:wght@900&display=swap">
+<link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a href="index.html"><img src="img/logo.svg" width="1260" height="360" alt="RIGWARE home"></a>
+    <nav aria-label="Main">
+      <a href="nanocore/index.html">Nanocore</a>
+      <a href="track.html">Track order</a>
+      <a href="cart.html" aria-current="page">Cart<span data-cart-count></span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page">
+  <h1>Your cart</h1>
+  <noscript><p class="lead">Turn on JavaScript to order, or message us on WhatsApp at @rigware.</p></noscript>
+  <div id="empty" hidden>
+    <p class="lead">Nothing in here yet.</p>
+    <p class="after"><a class="btn black" href="nanocore/index.html">See Nanocore</a></p>
+  </div>
+  <div class="checkout" id="checkout" hidden>
+    <form id="form" novalidate>
+      <h2>Delivery details</h2>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" autocomplete="name" maxlength="80" required>
+        <p class="wrong" id="name-wrong"></p>
+      </div>
+      <div class="field">
+        <label for="phone">Mobile number</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" aria-describedby="phone-help phone-wrong" required>
+        <small id="phone-help">We’ll call this number about your delivery. Example: 01712345678</small>
+        <p class="wrong" id="phone-wrong"></p>
+      </div>
+      <fieldset class="field">
+        <legend>Delivery area</legend>
+        <div class="choice">
+          <label><input type="radio" name="area" value="dhaka" required>Inside Dhaka<span data-fee="deliveryDhaka"></span></label>
+          <label><input type="radio" name="area" value="outside">Outside Dhaka<span data-fee="deliveryOutside"></span></label>
+        </div>
+        <p class="wrong" id="area-wrong"></p>
+      </fieldset>
+      <div class="field">
+        <label for="address">Full address</label>
+        <textarea id="address" name="address" rows="3" autocomplete="street-address" maxlength="400" aria-describedby="address-help address-wrong" required></textarea>
+        <small id="address-help">House, road, area and district</small>
+        <p class="wrong" id="address-wrong"></p>
+      </div>
+      <div class="field">
+        <label for="note">Note for us (optional)</label>
+        <textarea id="note" name="note" rows="2" maxlength="400"></textarea>
+      </div>
+      <div class="trap" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
+    <section class="sum">
+      <h2>Your order</h2>
+      <div id="lines"></div>
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="subtotal"></dd></div>
+        <div><dt>Delivery</dt><dd id="delivery"></dd></div>
+        <div><dt>Payment</dt><dd>Cash on delivery</dd></div>
+        <div class="total"><dt>Total</dt><dd id="total" aria-live="polite"></dd></div>
+      </dl>
+      <p class="alert" id="alert" role="alert"></p>
+      <button class="btn black full" id="place" form="form">Place order</button>
+      <a class="btn black full" id="ask" hidden href="https://wa.me/rigware" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <p class="small">We use your details only to deliver this order and contact you about it.</p>
+    </section>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/logo.svg" width="1260" height="360" alt="RIGWARE">
+      <p class="tag">Gear for the whole rig</p>
+    </div>
+    <ul>
+      <li><a href="https://wa.me/rigware" target="_blank" rel="noopener"><b>WhatsApp</b>@rigware</a></li>
+      <li><a href="https://www.facebook.com/rigwarebd/" target="_blank" rel="noopener"><b>Facebook</b>rigwarebd</a></li>
+      <li><a href="https://www.instagram.com/rigwarebd/" target="_blank" rel="noopener"><b>Instagram</b>@rigwarebd</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
